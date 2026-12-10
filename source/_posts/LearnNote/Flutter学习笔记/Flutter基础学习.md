@@ -120,3 +120,14 @@ Row：
 > crossAxisAlignment
 >
 > children
+
+
+
+## 关于Flutter打包
+
+软件打包可以通过指定不同平台打包，这样的话打包出来的软件体积就会小很多。
+
+```shell
+flutter build apk --target-platform android-arm,android-arm64,android-x64 --split-per-abi
+```
+
